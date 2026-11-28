@@ -1,0 +1,457 @@
+{
+  "encounters": [
+    {
+      "name": "散胶片",
+      "art": "Actors/ScrappedReel",
+      "health": 22,
+      "moves": [
+        {
+          "name": "甩片",
+          "damage": 5,
+          "hits": 1,
+          "noRepeat": true
+        },
+        {
+          "name": "擦击",
+          "damage": 4,
+          "hits": 1,
+          "noRepeat": true
+        },
+        {
+          "name": "抽打",
+          "damage": 7,
+          "hits": 1,
+          "noRepeat": true,
+          "firstTurn": 2,
+          "cooldown": 2
+        }
+      ],
+      "randomMoves": true
+    },
+    {
+      "name": "幕布守卫",
+      "art": "Enemies/CurtainGuard",
+      "health": 24,
+      "moves": [
+        {
+          "name": "推开",
+          "damage": 6,
+          "hits": 1
+        },
+        {
+          "name": "顶幕",
+          "block": 5,
+          "damage": 4,
+          "hits": 1
+        },
+        {
+          "name": "甩幕",
+          "damage": 8,
+          "hits": 1
+        }
+      ]
+    },
+    {
+      "moves": [
+        {
+          "block": 5,
+          "name": "封边"
+        },
+        {
+          "damage": 9,
+          "hits": 1,
+          "name": "剪断"
+        },
+        {
+          "damage": 7,
+          "hits": 1,
+          "name": "卷压"
+        }
+      ],
+      "art": "Enemies/SealSplicer",
+      "health": 34,
+      "name": "封片匠"
+    },
+    {
+      "name": "倒片机",
+      "art": "Enemies/RewindMachine",
+      "health": 62,
+      "moves": [
+        {
+          "name": "锁紧外壳",
+          "block": 5
+        },
+        {
+          "name": "双轮碾压",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "重卷",
+          "damage": 9,
+          "hits": 1
+        },
+        {
+          "name": "收紧银幕",
+          "strength": 1,
+          "suppression": 1
+        }
+      ]
+    },
+    {
+      "name": "玻璃替身",
+      "art": "Enemies/GlassDouble",
+      "health": 32,
+      "moves": [
+        {
+          "name": "碎光",
+          "damage": 5,
+          "hits": 2
+        },
+        {
+          "name": "覆面",
+          "block": 7,
+          "damage": 4,
+          "hits": 1
+        },
+        {
+          "name": "割裂",
+          "damage": 10,
+          "hits": 1
+        }
+      ]
+    },
+    {
+      "name": "铁框人",
+      "art": "Enemies/IronFrame",
+      "health": 36,
+      "moves": [
+        {
+          "name": "扣框",
+          "block": 9,
+          "damage": 4,
+          "hits": 1
+        },
+        {
+          "name": "铁框撞击",
+          "damage": 10,
+          "hits": 1
+        },
+        {
+          "name": "加固内框",
+          "block": 12
+        }
+      ]
+    },
+    {
+      "name": "拼接员",
+      "art": "Enemies/FilmJoiner",
+      "health": 46,
+      "moves": [
+        {
+          "name": "拼片",
+          "block": 9
+        },
+        {
+          "name": "分切",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "收余料",
+          "damage": 8,
+          "hits": 1,
+          "suppression": 1
+        }
+      ]
+    },
+    {
+      "name": "收卷员",
+      "art": "Enemies/TakeupReel",
+      "health": 74,
+      "moves": [
+        {
+          "name": "起卷",
+          "damage": 6,
+          "hits": 1,
+          "block": 9
+        },
+        {
+          "name": "硬压",
+          "damage": 12,
+          "hits": 1
+        },
+        {
+          "name": "连续收卷",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "加压",
+          "strength": 1,
+          "block": 8
+        }
+      ]
+    },
+    {
+      "name": "纸影",
+      "art": "Enemies/PaperShadow",
+      "health": 42,
+      "moves": [
+        {
+          "name": "散开",
+          "block": 8,
+          "damage": 7,
+          "hits": 1
+        },
+        {
+          "name": "叠影",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "回剪",
+          "damage": 11,
+          "hits": 1
+        }
+      ]
+    },
+    {
+      "name": "黑框放映灯",
+      "art": "D04",
+      "health": 45,
+      "moves": [
+        {
+          "name": "合遮光板",
+          "block": 8
+        },
+        {
+          "name": "两次直照",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "灼目",
+          "damage": 10,
+          "hits": 1,
+          "suppression": 1
+        }
+      ]
+    },
+    {
+      "name": "收幕机",
+      "art": "Enemies/CurtainWinch",
+      "health": 54,
+      "moves": [
+        {
+          "name": "拉紧幕布",
+          "block": 9,
+          "damage": 7,
+          "hits": 1
+        },
+        {
+          "name": "绞幕",
+          "damage": 8,
+          "hits": 2
+        },
+        {
+          "name": "校正",
+          "strength": 1,
+          "suppression": 1
+        }
+      ]
+    },
+    {
+      "name": "银幕总管",
+      "art": "Enemies/ScreenMaster",
+      "health": 86,
+      "moves": [
+        {
+          "name": "场务检查",
+          "damage": 6,
+          "hits": 2
+        },
+        {
+          "name": "压片",
+          "block": 8,
+          "damage": 9,
+          "hits": 1
+        },
+        {
+          "name": "提速",
+          "strength": 1,
+          "suppression": 1
+        }
+      ],
+      "finaleAt": 46,
+      "finale": [
+        {
+          "name": "收束",
+          "block": 10,
+          "strength": 1
+        },
+        {
+          "name": "终幕齐落",
+          "damage": 5,
+          "hits": 3
+        },
+        {
+          "name": "关灯",
+          "damage": 15,
+          "hits": 1,
+          "suppression": 1
+        }
+      ]
+    },
+    {
+      "name": "侧幕巡灯",
+      "art": "Enemies/CurtainGuard",
+      "health": 23,
+      "moves": [
+        {
+          "name": "探灯",
+          "damage": 0,
+          "hits": 0,
+          "block": 6
+        },
+        {
+          "name": "双扫",
+          "damage": 4,
+          "hits": 2,
+          "block": 0
+        },
+        {
+          "name": "闭灯回扫",
+          "damage": 6,
+          "hits": 1,
+          "block": 0
+        }
+      ]
+    },
+    {
+      "name": "反剪匠",
+      "art": "Enemies/SealSplicer",
+      "health": 32,
+      "moves": [
+        {
+          "name": "夹住片头",
+          "damage": 6,
+          "hits": 1,
+          "block": 5
+        },
+        {
+          "name": "逆向剪片",
+          "damage": 5,
+          "hits": 2,
+          "block": 0
+        },
+        {
+          "name": "护住胶片",
+          "damage": 0,
+          "hits": 0,
+          "block": 8
+        }
+      ]
+    },
+    {
+      "name": "裂光替身",
+      "art": "Enemies/GlassDouble",
+      "health": 33,
+      "moves": [
+        {
+          "name": "映出虚影",
+          "damage": 0,
+          "hits": 0,
+          "block": 9
+        },
+        {
+          "name": "双面折光",
+          "damage": 5,
+          "hits": 2,
+          "block": 0
+        },
+        {
+          "name": "抖掉碎片",
+          "damage": 9,
+          "hits": 1,
+          "block": 0
+        }
+      ]
+    },
+    {
+      "name": "锁框监工",
+      "art": "Enemies/IronFrame",
+      "health": 45,
+      "moves": [
+        {
+          "name": "扣第二道框",
+          "damage": 0,
+          "hits": 0,
+          "block": 11
+        },
+        {
+          "name": "框角砸落",
+          "damage": 12,
+          "hits": 1,
+          "block": 0
+        },
+        {
+          "name": "压住片带",
+          "damage": 6,
+          "hits": 1,
+          "block": 4
+        }
+      ]
+    },
+    {
+      "name": "漏光吊灯",
+      "art": "Enemies/GlassDouble",
+      "health": 43,
+      "moves": [
+        {
+          "name": "漏光",
+          "damage": 10,
+          "hits": 1,
+          "block": 0
+        },
+        {
+          "name": "交叉直照",
+          "damage": 6,
+          "hits": 2,
+          "block": 0
+        },
+        {
+          "name": "合拢灯罩",
+          "damage": 0,
+          "hits": 0,
+          "block": 8
+        }
+      ]
+    },
+    {
+      "name": "返幕机",
+      "art": "Enemies/CurtainWinch",
+      "health": 55,
+      "moves": [
+        {
+          "name": "反拉侧幕",
+          "damage": 5,
+          "hits": 2,
+          "block": 0
+        },
+        {
+          "name": "压紧导轨",
+          "damage": 8,
+          "hits": 1,
+          "block": 9
+        },
+        {
+          "name": "绞回胶片",
+          "damage": 16,
+          "hits": 1,
+          "block": 0
+        }
+      ]
+    }
+  ]
+}
