@@ -8,7 +8,7 @@
 
 ## 下载试玩
 
-[下载 Windows 试玩版](https://github.com/Justin-Wen987/Midnight/releases/download/untagged-d2fd5a3ff256f240f011/Midnight-Windows.zip)。完整解压后双击 `Midnight.exe`。
+[下载 Windows 试玩版](https://github.com/Justin-Wen987/Midnight/releases/download/windows-demo/Midnight-Windows.zip)。完整解压后双击 `Midnight.exe`。
 
 ## 玩法
 
