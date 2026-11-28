@@ -6,6 +6,10 @@
 
 [玩法](#玩法) · [打开工程](#打开工程) · [本地数据](#本地数据)
 
+## 下载试玩
+
+[下载 Windows 试玩版](https://github.com/Justin-Wen987/Midnight/releases/download/untagged-d2fd5a3ff256f240f011/Midnight-Windows.zip)。完整解压后双击 `Midnight.exe`。
+
 ## 玩法
 
 - **决定下一发。** 普通装填补空位。燃烧弹和穿甲弹还可以替换普通弹，新装进去的子弹先打出。
